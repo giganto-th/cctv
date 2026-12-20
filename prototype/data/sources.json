@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-12-07T01:52:32.188Z",
-  "durationSec": 46,
+  "fetchedAt": "2026-12-20T23:31:52.738Z",
+  "durationSec": 43,
   "totals": {
-    "cameras": 280,
+    "cameras": 312,
     "duplicatesRemoved": 0,
     "bySource": {
-      "osm": 280,
+      "osm": 312,
       "bma": 0,
       "dgt": 0,
       "gdcc": 0
     },
     "byProvince": {
       "pri": 2,
-      "bkk": 115,
+      "bkk": 129,
       "spk": 8,
       "sni": 3,
       "pkt": 13,
       "kkn": 3,
-      "cmi": 50,
+      "cmi": 62,
       "yla": 1,
       "skn": 1,
       "cpn": 1,
@@ -26,7 +26,7 @@
       "kbi": 5,
       "nbi": 43,
       "lei": 4,
-      "cbi": 8,
+      "cbi": 14,
       "ska": 1,
       "skw": 2,
       "plk": 3,
@@ -49,7 +49,7 @@
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors",
       "ok": true,
-      "count": 280,
+      "count": 312,
       "endpoint": "https://overpass-api.de/api/interpreter",
       "error": null,
       "notes": "ตำแหน่งกล้องที่อาสาสมัคร OSM บันทึกไว้ ครอบคลุมทั้งกล้องรัฐและเอกชน ไม่มีสถานะออนไลน์หรือภาพสด"
